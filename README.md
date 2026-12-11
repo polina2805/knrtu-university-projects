@@ -14,10 +14,9 @@
 
 | Category | Description |
 |---|---|
-| 🌐 Web Development | Веб-сайты и веб-приложения |
-| 💻 Programming | Программирование и алгоритмы |
-| 📊 Data Analysis | Работа с данными и аналитика |
-| 📚 Other Projects | Другие учебные работы |
+| 🌐 [Web Development](./web-development/) | Веб-сайты и веб-приложения |
+| 💻 [Programming](./programming/) | Программирование и лабораторные работы |
+
 
 ## 🛠️ Technologies
 
