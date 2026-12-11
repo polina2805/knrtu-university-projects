@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSobol - Эксклюзивные соболиные шубы</title>
+    <link rel="icon" href="images/icons/logo-icon.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Raleway', sans-serif; color: #333; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .btn { display: inline-block; padding: 12px 30px; border-radius: 30px; text-decoration: none; font-weight: 500; transition: all 0.3s; border: 2px solid #8B4513; }
+        .btn-primary { background: #8B4513; color: white; }
+        .btn-primary:hover { background: #A0522D; }
+        .btn-outline { background: transparent; color: #8B4513; }
+        .btn-outline:hover { background: #8B4513; color: white; }
+        .section-title { font-family: 'Playfair Display', serif; font-size: 2.5rem; text-align: center; margin-bottom: 3rem; color: #5D4037; }
+        section { padding: 80px 0; }
+        .header { background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .header-inner { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+        .logo a { text-decoration: none; }
+        .logo h1 { font-family: 'Playfair Display', serif; font-size: 2rem; color: #5D4037; }
+        .logo span { color: #8B4513; }
+        .main-nav ul { display: flex; list-style: none; }
+        .main-nav li { margin-left: 30px; }
+        .main-nav a { text-decoration: none; color: #5D4037; font-weight: 500; }
+        
+        .hero { 
+            background: linear-gradient(rgba(43, 24, 16, 0.85), rgba(43, 24, 16, 0.9)), 
+                        url('images/hero/hero-bg.jpg') center/cover no-repeat;
+            color: white; 
+            text-align: center; 
+            padding: 180px 0 100px; 
+            margin-top: 80px; 
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+        }
+        
+        .hero h2 { font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; max-width: 700px; margin: 0 auto 30px; }
+        .features-grid, .expansion-grid, .recommendations-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 40px; }
+        .feature-card, .expansion-card, .recommend-card { text-align: center; padding: 30px 20px; border-radius: 10px; background: #FFF8F0; }
+        .feature-icon { font-size: 2.5rem; color: #8B4513; margin-bottom: 20px; }
+        .expansion-grid { grid-template-columns: repeat(4, 1fr); }
+        .expansion-letter { font-size: 3rem; color: #8B4513; font-weight: bold; margin-bottom: 10px; }
+        .contacts-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; }
+        .map-placeholder { height: 300px; background: #eee; display: flex; align-items: center; justify-content: center; border-radius: 10px; }
+        .footer { background: #5D4037; color: white; padding: 60px 0 20px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-bottom: 40px; }
+        @media (max-width: 768px) {
+            .features-grid, .expansion-grid, .recommendations-grid, .contacts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .hero h2 { font-size: 2.5rem; }
+            .section-title { font-size: 2rem; }
+            .main-nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1>P<span>Sobol</span></h1>
+                        <p>Эксклюзивные соболиные шубы</p>
+                    </a>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html" class="active">Главная</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="#why">Почему мы</a></li>
+                        <li><a href="#expansion">О нас</a></li>
+                        <li><a href="#recommend">Рекомендации</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="catalog.html" class="btn btn-outline">Каталог</a>
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Изысканные соболиные шубы от P<span>Sobol</span></h2>
+                <p>Соболь — символ роскоши и статуса. Мы создаем уникальные изделия, которые подчеркивают вашу индивидуальность.</p>
+                <a href="catalog.html" class="btn btn-primary">Перейти в каталог</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Почему выбирают нашу фирму -->
+    <section id="why" class="why-us">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают P<span>Sobol</span></h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Эксклюзивность</h3>
+                    <p>Каждая шуба — уникальное произведение искусства. Мы не выпускаем более 5 одинаковых моделей.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Этичное производство</h3>
+                    <p>Мех только от сертифицированных ферм, где соблюдают гуманные стандарты содержания животных.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-ruler-combined"></i>
+                    </div>
+                    <h3>Индивидуальный пошив</h3>
+                    <p>Подгонка по вашим меркам. Бесплатные корректировки в течение первого года носки.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Расшифровка магазина (что нужно клиентам) -->
+    <section id="expansion" class="expansion">
+        <div class="container">
+            <h2 class="section-title">Что значит P<span>Sobol</span> для наших клиентов</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px; font-size: 1.1rem;">Название нашего бренда отражает главные ценности, которые мы дарим каждому клиенту:</p>
+            
+            <div class="expansion-grid">
+                <div class="expansion-card">
+                    <div class="expansion-letter">P</div>
+                    <h3>Престиж</h3>
+                    <p>Владеть соболиной шубой от PSobol — значит принадлежать к элите. Это статус, который заметен с первого взгляда.</p>
+                </div>
+                <div class="expansion-card">
+                    <div class="expansion-letter">S</div>
+                    <h3>Стиль</h3>
+                    <p>Наши дизайнеры создают модели, которые остаются актуальными десятилетиями. Вне времени, вне трендов.</p>
+                </div>
+                <div class="expansion-card">
+                    <div class="expansion-letter">O</div>
+                    <h3>Обворожительность</h3>
+                    <p>Соболь притягивает взгляды. Вы будете чувствовать себя королевой в любой ситуации.</p>
+                </div>
+                <div class="expansion-card">
+                    <div class="expansion-letter">L</div>
+                    <h3>Любовь к деталям</h3>
+                    <p>Каждая строчка, каждая застежка продумана до мелочей. Мы уделяем внимание тому, что другие не замечают.</p>
+                </div>
+            </div>
+            
+            <div style="background: #FFF8F0; padding: 30px; border-radius: 10px; margin-top: 50px;">
+                <h3 style="text-align: center; color: #8B4513; margin-bottom: 20px;">Что нужно нашим клиентам?</h3>
+                <p style="text-align: center; font-size: 1.1rem;">Наши клиенты ценят не просто вещь, а инвестицию в себя. Они ищут:</p>
+                <ul style="columns: 2; margin-top: 20px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                    <li>Безупречное качество материалов</li>
+                    <li>Уникальность и эксклюзивность</li>
+                    <li>Комфорт и удобство носки</li>
+                    <li>Статус и признание</li>
+                    <li>Долговечность и timeless-дизайн</li>
+                    <li>Персональный сервис</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Нас рекомендуют и почему -->
+    <section id="recommend" class="recommendations" style="background: #F5F5F5;">
+        <div class="container">
+            <h2 class="section-title">Нас рекомендуют</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px; font-size: 1.1rem;">Вот что говорят о нас те, кто уже оценил качество P<span>Sobol</span>:</p>
+            
+            <div class="recommendations-grid">
+                <div class="recommend-card">
+                    <div class="recommend-avatar" style="width: 80px; height: 80px; background: #8B4513; border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Анна, 42 года</h3>
+                    <p style="font-style: italic;">"Моя шуба от PSobol - это лучшее вложение за последние 10 лет. Ношу уже 5 сезонов, выглядит как новая. Все подруги спрашивают, где купила."</p>
+                </div>
+                <div class="recommend-card">
+                    <div class="recommend-avatar" style="width: 80px; height: 80px; background: #8B4513; border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Елена, 38 лет</h3>
+                    <p style="font-style: italic;">"Заказывала индивидуальный пошив. Сервис на высшем уровне! Учли все мои пожелания, даже те, о которых я сама не подумала. Теперь только PSobol!"</p>
+                </div>
+                <div class="recommend-card">
+                    <div class="recommend-avatar" style="width: 80px; height: 80px; background: #8B4513; border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Ольга, 50 лет</h3>
+                    <p style="font-style: italic;">"Подарили дочери на свадьбу. Ничего подобного не видела даже в Милане! Качество меха поражает. Это действительно эксклюзив."</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <h3 style="color: #8B4513; margin-bottom: 20px;">Почему нас рекомендуют?</h3>
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <p>1. <strong>Честность</strong> - мы никогда не выдаем мутоновую норку за соболя.</p>
+                    <p>2. <strong>Прозрачность</strong> - предоставляем все сертификаты на мех.</p>
+                    <p>3. <strong>Ответственность</strong> - 3 года гарантии на все изделия.</p>
+                    <p>4. <strong>Забота о клиенте</strong> - бесплатное хранение шуб летом.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts-grid">
+                <div>
+                    <h3 style="color: #8B4513; margin-bottom: 20px;">Наши салоны</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> <strong>Москва</strong>, ул. Тверская, 18</p>
+                    <p><i class="fas fa-map-marker-alt"></i> <strong>Санкт-Петербург</strong>, Невский пр., 45</p>
+                    <p><i class="fas fa-map-marker-alt"></i> <strong>Сочи</strong>, ул. Навагинская, 12</p>
+                    
+                    <div style="margin-top: 30px;">
+                        <h3 style="color: #8B4513; margin-bottom: 20px;">Связаться с нами</h3>
+                        <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                        <p><i class="fas fa-envelope"></i> info@psobol.ru</p>
+                        <p><i class="fab fa-instagram"></i> @psobol_official</p>
+                    </div>
+                </div>
+                <div>
+                        <div style="flex: 1; text-align: right;">
+                            <h3 style="color: #8B4513; margin-bottom: 20px;">Часы работы</h3>
+                            <p><strong>Пн-Пт:</strong> 10:00 - 20:00</p>
+                            <p><strong>Сб-Вс:</strong> 11:00 - 19:00</p>
+                            <p style="margin-top: 20px; font-size: 0.9rem; color: #666;">
+                                <i class="fas fa-info-circle"></i> По предварительной записи возможен прием вне часов работы
+                            </p>
+                        </div>
+                    </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>P<span>Sobol</span></h3>
+                    <p>Эксклюзивные соболиные шубы с 2005 года</p>
+                </div>
+                <div>
+                    <h3>Быстрые ссылки</h3>
+                    <p><a href="catalog.html" style="color: white;">Каталог</a></p>
+                    <p><a href="#why" style="color: white;">О нас</a></p>
+                </div>
+                <div>
+                    <h3>Подписка</h3>
+                    <p>Узнавайте первыми о новых коллекциях</p>
+                    <input type="email" placeholder="Ваш email" style="padding: 10px; border-radius: 5px; border: none; width: 100%; max-width: 250px; margin-top: 10px;">
+                </div>
+            </div>
+            <div style="text-align: center; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px;">
+                <p>&copy; 2025 PSobol. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Плавная прокрутка
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+    <script>
+
+
+        // Открытие/закрытие мобильного меню
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const mainNav = document.querySelector('.main-nav');
+            
+            if (menuToggle && mainNav) {
+                menuToggle.addEventListener('click', function() {
+                    mainNav.classList.toggle('active');
+                    
+                    // Меняем иконку
+                    const icon = this.querySelector('i');
+                    if (mainNav.classList.contains('active')) {
+                        icon.classList.remove('fa-bars');
+                        icon.classList.add('fa-times');
+                    } else {
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    }
+                });
+            }
+            
+            console.log('Меню готово к работе!');
+        });
+        </script>
+        
+</body>
+</html>

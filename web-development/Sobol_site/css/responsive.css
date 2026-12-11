@@ -1,0 +1,272 @@
+/* Адаптивные стили для всех разрешений */
+
+/* >=1200 px - уже в основных стилях */
+
+/* 992-1199 px */
+@media (max-width: 1199px) {
+    .container {
+        max-width: 960px;
+    }
+    
+    .hero h2 {
+        font-size: 3rem;
+    }
+    
+    .product-detail {
+        gap: 30px;
+    }
+}
+
+/* 768-991 px */
+@media (max-width: 991px) {
+    .container {
+        max-width: 720px;
+    }
+    
+    .header-inner {
+        flex-wrap: wrap;
+    }
+    
+    .main-nav {
+        order: 3;
+        width: 100%;
+        margin-top: 15px;
+        display: none;
+    }
+    
+    .main-nav.active {
+        display: block;
+    }
+    
+    .main-nav ul {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .main-nav li {
+        margin: 0;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .main-nav a {
+        display: block;
+        padding: 12px 0;
+    }
+    
+    .menu-toggle {
+        display: block;
+    }
+    
+    .hero {
+        padding: 150px 0 80px;
+    }
+    
+    .hero h2 {
+        font-size: 2.5rem;
+    }
+    
+    .catalog-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .filters-sidebar {
+        position: static;
+        margin-bottom: 30px;
+    }
+    
+    .product-detail {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .contacts-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .expansion-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 576-767 px */
+@media (max-width: 767px) {
+    .container {
+        max-width: 540px;
+        padding: 0 15px;
+    }
+    
+    .section-padding {
+        padding: 60px 0;
+    }
+    
+    .hero {
+        padding: 120px 0 60px;
+        min-height: 70vh;
+    }
+    
+    .hero h2 {
+        font-size: 2.2rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .features-grid,
+    .recommendations-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .catalog-controls {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+    
+    .product-actions-large {
+        flex-direction: column;
+    }
+    
+    .tabs {
+        flex-wrap: wrap;
+    }
+    
+    .tab-btn {
+        flex: 1;
+        min-width: 120px;
+        text-align: center;
+    }
+}
+
+/* 460-575 px */
+@media (max-width: 575px) {
+    .logo h1 {
+        font-size: 1.7rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    
+    .section-title {
+        font-size: 1.7rem;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .expansion-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .product-image {
+        height: 300px;
+    }
+    
+    .main-image {
+        height: 400px;
+    }
+    
+    .thumbnail {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .pagination {
+        flex-wrap: wrap;
+    }
+    
+    .btn {
+        padding: 10px 25px;
+        font-size: 0.9rem;
+    }
+}
+
+/* 414-460 px */
+@media (max-width: 460px) {
+    .container {
+        padding: 0 12px;
+    }
+    
+    .hero {
+        padding: 100px 0 50px;
+    }
+    
+    .header-inner {
+        padding: 5px 0;
+    }
+    
+    .product-price-large {
+        font-size: 1.8rem;
+    }
+    
+    .option-buttons {
+        justify-content: center;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 375-413 px */
+@media (max-width: 413px) {
+    .hero h2 {
+        font-size: 1.6rem;
+    }
+    
+    .page-header h1 {
+        font-size: 2rem;
+    }
+    
+    .product-details h1 {
+        font-size: 1.8rem;
+    }
+    
+    .tab-btn {
+        min-width: 100px;
+        padding: 12px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+}
+
+/* 320-374 px */
+@media (max-width: 374px) {
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.4rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .btn {
+        padding: 8px 20px;
+        font-size: 0.85rem;
+    }
+    
+    .product-actions {
+        flex-direction: column;
+    }
+    
+    .quantity-selector {
+        justify-content: center;
+    }
+}

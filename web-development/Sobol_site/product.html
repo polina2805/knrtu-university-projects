@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sable Imperial - PSobol</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1>P<span>Sobol</span></h1>
+                        <p>Эксклюзивные соболиные шубы</p>
+                    </a>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="product.html" class="active">Товар</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="breadcrumbs container">
+        <a href="index.html"><i class="fas fa-home"></i> Главная</a> / 
+        <a href="catalog.html">Каталог</a> / 
+        <span>Sable Imperial</span>
+    </div>
+
+    <!-- Основной контент страницы товара -->
+    <main class="product-page">
+        <div class="container">
+            <div class="product-detail">
+                <!-- Левая колонка - Галерея -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img src="images/products/sable-imperial-1.jpg" alt="Шуба Sable Imperial" id="mainProductImage">
+                        <div class="product-badge-large">Хит продаж</div>
+                    </div>
+                    <div class="thumbnail-images">
+                        <div class="thumbnail active">
+                            <img src="images/products/sable-imperial-2.jpg" alt="1">
+                        </div>
+                        <div class="thumbnail">
+                            <img src="images/products/sable-imperial-3.jpg" alt="2">
+                        </div>
+                        <div class="thumbnail">
+                            <img src="images/products/sable-imperial-4.jpg"alt="3">
+                        </div>
+                        <div class="thumbnail">
+                            <img src="images/products/sable-imperial-1.jpg"alt="4">
+                        </div>
+                        <div class="thumbnail">
+                            <img src="images/products/sable-imperial-5.jpg"alt="5">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Правая колонка - Информация -->
+                <div class="product-details">
+                    <h1>Шуба "Sable Imperial"</h1>
+                    
+                    <div class="product-meta">
+                        <span><i class="fas fa-hashtag"></i> Артикул: PSI-2023-001</span>
+                        <span><i class="fas fa-check-circle"></i> В наличии: 2 шт.</span>
+                        <span><i class="fas fa-eye"></i> 156 просмотров</span>
+                    </div>
+                    
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-value">4.7</span>
+                        <span class="reviews-count">(12 отзывов)</span>
+                        <a href="#reviews" class="write-review">Написать отзыв</a>
+                    </div>
+                    
+                    <div class="product-description-large">
+                        <p>Императорский соболь высшего качества из эксклюзивной коллекции. Модель с приталенным силуэтом подчеркивает женственность, а классический воротник-стойка добавляет элегантности.</p>
+                        <p>Каждый мех отобран вручную по цвету, густоте и блеску. Ручная работа мастеров с 20-летним опытом.</p>
+                    </div>
+                    
+                    <div class="product-price-large">
+                        <span class="current-price">1 250 000 ₽</span>
+                        <span class="old-price">1 500 000 ₽</span>
+                        <span class="discount">-17%</span>
+                    </div>
+                    
+                    <div class="product-features">
+                        <div class="feature">
+                            <i class="fas fa-truck"></i>
+                            <span>Бесплатная доставка</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Гарантия 3 года</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Бесплатное хранение</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-undo"></i>
+                            <span>Возврат в течение 14 дней</span>
+                        </div>
+                    </div>
+
+                    <!-- Выбор характеристик -->
+                    <div class="product-options">
+                        <div class="option-group">
+                            <h4><i class="fas fa-palette"></i> Цвет:</h4>
+                            <div class="option-buttons">
+                                <button class="option-btn active" data-value="black">
+                                    <span class="color-sample" style="background: #000;"></span>
+                                    Черный
+                                </button>
+                                <button class="option-btn" data-value="brown">
+                                    <span class="color-sample" style="background: #8B4513;"></span>
+                                    Коричневый
+                                </button>
+                                <button class="option-btn" data-value="dark-brown">
+                                    <span class="color-sample" style="background: #2C1810;"></span>
+                                    Темно-коричневый
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="option-group">
+                            <h4><i class="fas fa-ruler-vertical"></i> Размер:</h4>
+                            <div class="option-buttons">
+                                <button class="option-btn">42</button>
+                                <button class="option-btn active">44</button>
+                                <button class="option-btn">46</button>
+                                <button class="option-btn">48</button>
+                                <button class="option-btn">50</button>
+                            </div>
+                        </div>
+                        
+                        <div class="option-group">
+                            <h4><i class="fas fa-ruler-combined"></i> Длина:</h4>
+                            <div class="option-buttons">
+                                <button class="option-btn active">Стандартная (110 см)</button>
+                                <button class="option-btn">Короткая (90 см)</button>
+                                <button class="option-btn">Длинная (130 см)</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Количество и кнопки -->
+                    <div class="product-action-section">
+                        <div class="quantity-selector">
+                            <h4>Количество:</h4>
+                            <div class="quantity-controls">
+                                <button class="quantity-btn quantity-minus"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="quantity-input" value="1" min="1" max="5">
+                                <button class="quantity-btn quantity-plus"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                        
+                        <div class="product-actions-large">
+                            <button class="btn btn-primary btn-add-to-cart">
+                                <i class="fas fa-shopping-bag"></i> Добавить в корзину
+                            </button>
+                            <button class="btn btn-outline btn-wishlist">
+                                <i class="far fa-heart"></i> В избранное
+                            </button>
+                            <button class="btn btn-outline btn-compare">
+                                <i class="fas fa-balance-scale"></i> Сравнить
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Дополнительная информация -->
+                    <div class="product-extra-info">
+                        <div class="extra-item">
+                            <i class="fas fa-credit-card"></i>
+                            <div>
+                                <strong>Рассрочка 0%</strong>
+                                <p>На 12 месяцев от 104 167 ₽/мес</p>
+                            </div>
+                        </div>
+                        <div class="extra-item">
+                            <i class="fas fa-gift"></i>
+                            <div>
+                                <strong>Подарок</strong>
+                                <p>Чехол для хранения в подарок</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Вкладки с подробной информацией -->
+            <div class="product-tabs">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="description">
+                        <i class="fas fa-file-alt"></i> Описание
+                    </button>
+                    <button class="tab-btn" data-tab="characteristics">
+                        <i class="fas fa-list"></i> Характеристики
+                    </button>
+                    <button class="tab-btn" data-tab="reviews">
+                        <i class="fas fa-star"></i> Отзывы <span class="badge">12</span>
+                    </button>
+                    <button class="tab-btn" data-tab="delivery">
+                        <i class="fas fa-truck"></i> Доставка
+                    </button>
+                    <button class="tab-btn" data-tab="care">
+                        <i class="fas fa-hands"></i> Уход
+                    </button>
+                </div>
+                
+                <div class="tab-content active" id="description">
+                    <h3>Шуба "Sable Imperial"</h3>
+                    <p>Эксклюзивная модель из императорского соболя — самого ценного и редкого вида меха в мире. Каждый мех отбирается вручную по цвету, густоте и блеску для создания идеального сочетания.</p>
+                    
+                    <h4>Особенности модели:</h4>
+                    <ul>
+                        <li><strong>Мех:</strong> Императорский соболь (Россия), отборный, густой, с глубоким блеском</li>
+                        <li><strong>Подкладка:</strong> 100% натуральный шелк с вышивкой PSobol</li>
+                        <li><strong>Фурнитура:</strong> Позолоченные пуговицы и застежки ручной работы</li>
+                        <li><strong>Крой:</strong> Приталенный силуэт с расширением к низу</li>
+                        <li><strong>Воротник:</strong> Классическая стойка, можно носить отложенным</li>
+                        <li><strong>Карманы:</strong> Прорезные карманы с шелковой подкладкой</li>
+                        <li><strong>Вес:</strong> 1.8 кг (легкая и теплая)</li>
+                        <li><strong>Производство:</strong> 120 часов ручной работы</li>
+                    </ul>
+                    
+                    <h4>Комплектация:</h4>
+                    <ul>
+                        <li>Шуба в индивидуальной упаковке</li>
+                        <li>Чехол для хранения из дышащей ткани</li>
+                        <li>Сертификат подлинности с номером</li>
+                        <li>Инструкция по уходу</li>
+                        <li>Подарочная карточка</li>
+                    </ul>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="characteristics">
+                    <table class="specifications-table">
+                        <tr>
+                            <th colspan="2">Основные характеристики</th>
+                        </tr>
+                        <tr>
+                            <td>Тип меха</td>
+                            <td>Императорский соболь</td>
+                        </tr>
+                        <tr>
+                            <td>Страна производства меха</td>
+                            <td>Россия</td>
+                        </tr>
+                        <tr>
+                            <td>Страна пошива</td>
+                            <td>Россия, Москва</td>
+                        </tr>
+                        <tr>
+                            <td>Подкладка</td>
+                            <td>100% натуральный шелк</td>
+                        </tr>
+                        <tr>
+                            <td>Вес</td>
+                            <td>1.8 кг</td>
+                        </tr>
+                        <tr>
+                            <td>Длина (стандартная)</td>
+                            <td>110 см</td>
+                        </tr>
+                        <tr>
+                            <td>Сезон</td>
+                            <td>Демисезонная/зимняя</td>
+                        </tr>
+                        <tr>
+                            <td>Температурный режим</td>
+                            <td>До -30°C</td>
+                        </tr>
+                        <tr>
+                            <td>Гарантия</td>
+                            <td>3 года</td>
+                        </tr>
+                        <tr>
+                            <td>Срок изготовления</td>
+                            <td>14-21 день</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="tab-content" id="reviews">
+                    <div class="reviews-header">
+                        <h3>Отзывы покупателей</h3>
+                        <button class="btn btn-primary btn-write-review">
+                            <i class="fas fa-pen"></i> Написать отзыв
+                        </button>
+                    </div>
+                    
+                    <div class="reviews-summary">
+                        <div class="average-rating">
+                            <div class="rating-number">4.7</div>
+                            <div class="stars-large">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p>12 отзывов</p>
+                        </div>
+                    </div>
+                    
+                    <div class="review-item">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <div class="reviewer-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <h4>Анна Петрова</h4>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="review-date">15.12.2023</span>
+                        </div>
+                        <div class="review-content">
+                            <h5>Лучшая покупка в жизни!</h5>
+                            <p>Носила уже две зимы - выглядит как новая. Качество меха потрясающее, все подруги спрашивают, где купила. Очень теплая, при этом легкая. Спасибо PSobol!</p>
+                        </div>
+                        <div class="review-photos">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="delivery">
+                    <h3>Доставка и оплата</h3>
+                    
+                    <div class="delivery-options">
+                        <div class="delivery-option">
+                            <i class="fas fa-truck-fast"></i>
+                            <div>
+                                <h4>Курьерская доставка</h4>
+                                <p>Бесплатная доставка по всей России. В Москве и Санкт-Петербурге — доставка в день заказа при наличии товара на складе.</p>
+                                <p><strong>Срок:</strong> 1-3 дня</p>
+                            </div>
+                        </div>
+                        
+                        <div class="delivery-option">
+                            <i class="fas fa-store"></i>
+                            <div>
+                                <h4>Самовывоз из салона</h4>
+                                <p>Москва, ул. Тверская, 18. Бесплатно. Предварительно позвоните для подтверждения наличия.</p>
+                                <p><strong>Часы работы:</strong> 10:00-20:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="payment-options">
+                        <h4>Способы оплаты:</h4>
+                        <div class="payment-methods">
+                            <span class="payment-method"><i class="fas fa-money-bill-wave"></i> Наличные</span>
+                            <span class="payment-method"><i class="fas fa-credit-card"></i> Картой</span>
+                            <span class="payment-method"><i class="fas fa-university"></i> Рассрочка</span>
+                            <span class="payment-method"><i class="fas fa-file-invoice"></i> Безналичный расчет</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="care">
+                    <h3>Уход за изделием</h3>
+                    
+                    <div class="care-instructions">
+                        <div class="care-item">
+                            <i class="fas fa-snowflake"></i>
+                            <h4>Хранение</h4>
+                            <p>Храните в прохладном сухом месте в чехле из дышащей ткани. Не используйте полиэтиленовые пакеты.</p>
+                        </div>
+                        
+                        <div class="care-item">
+                            <i class="fas fa-wind"></i>
+                            <h4>Сушка</h4>
+                            <p>Сушите при комнатной температуре вдали от отопительных приборов и прямых солнечных лучей.</p>
+                        </div>
+                        
+                        <div class="care-item">
+                            <i class="fas fa-pump-soap"></i>
+                            <h4>Чистка</h4>
+                            <p>Рекомендуем профессиональную химчистку раз в сезон. Не стирать и не гладить.</p>
+                        </div>
+                        
+                        <div class="care-item">
+                            <i class="fas fa-tshirt"></i>
+                            <h4>Носка</h4>
+                            <p>Избегайте контакта с парфюмерией и косметикой. Не носите рюкзак поверх шубы.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>P<span>Sobol</span></h3>
+                    <p>Эксклюзивные соболиные шубы с 2005 года</p>
+                </div>
+                <div>
+                    <h3>Быстрые ссылки</h3>
+                    <p><a href="catalog.html" style="color: white;">Каталог</a></p>
+                    <p><a href="#why" style="color: white;">О нас</a></p>
+                </div>
+                <div>
+                    <h3>Подписка</h3>
+                    <p>Узнавайте первыми о новых коллекциях</p>
+                    <input type="email" placeholder="Ваш email" style="padding: 10px; border-radius: 5px; border: none; width: 100%; max-width: 250px; margin-top: 10px;">
+                </div>
+            </div>
+            <div style="text-align: center; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px;">
+                <p>&copy; 2025 PSobol. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="js/main.js"></script>
+    <script>
+        // Дополнительный JS для страницы товара
+        document.addEventListener('DOMContentLoaded', function() {
+            // Логика для страницы товара
+            console.log('Страница товара загружена');
+        });
+    </script>
+</body>
+</html>
