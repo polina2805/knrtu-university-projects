@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>{{ title }}</h1>
+
+<!-- 🆕 Добавляем enctype для загрузки файлов! -->
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    
+    <div class="form-error">{{ form.non_field_errors }}</div>
+    
+    <!-- 🆕 Отображение фотографии -->
+    <p>
+        <label class="form-label">Фотография:</label><br>
+        {% if user.photo %}
+            <img src="{{ user.photo.url }}" alt="Фото пользователя" style="max-width: 200px; border-radius: 8px;">
+        {% else %}
+            <img src="{{ default_image }}" alt="Фото по умолчанию" style="max-width: 200px; border-radius: 8px; opacity: 0.7;">
+        {% endif %}
+    </p>
+    
+    <!-- Остальные поля формы -->
+    {% for f in form %}
+    <p>
+        <label class="form-label" for="{{ f.id_for_label }}">
+            {{ f.label }}:
+        </label>
+        {{ f }}
+    </p>
+    {% if f.errors %}
+    <div class="form-error">{{ f.errors }}</div>
+    {% endif %}
+    {% endfor %}
+    
+    <p><button type="submit">Сохранить</button></p>
+</form>
+
+<!-- Ссылка на смену пароля -->
+<hr>
+<p><a href="{% url 'users:password_change' %}">🔐 Сменить пароль</a></p>
+
+{% endblock %}

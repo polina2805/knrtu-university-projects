@@ -1,0 +1,242 @@
+.form-input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-input:focus {
+    border-color: #3F4137;
+    outline: none;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-error {
+    color: #d32f2f;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+.form-error ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.form-error {
+    color: #d32f2f;
+    font-size: 14px;
+    margin: 10px 0;
+    padding: 8px 12px;
+    background: #ffebee;
+    border-left: 4px solid #f44336;
+    border-radius: 4px;
+}
+
+nav form button {
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    text-decoration: underline;
+    padding: 0;
+    font: inherit;
+    display: inline;
+}
+nav form button:hover {
+    color: #3F4137; 
+}
+
+/* ========== ИИ-помощник ========== */
+.ai-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.ai-title {
+    font-size: 2.5em;
+    text-align: center;
+    margin-bottom: 10px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ai-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+
+/* Форма */
+.ai-form {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.form-group textarea {
+    width: 100%;
+    padding: 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    font-size: 16px;
+    font-family: inherit;
+    resize: vertical;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+}
+
+/* Кнопка */
+.btn-ai {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+}
+
+.btn-icon {
+    font-size: 20px;
+}
+
+.btn-ai:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-ai:active {
+    transform: translateY(0);
+}
+
+/* Результат ИИ */
+.ai-result {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 30px;
+    animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.result-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.result-icon {
+    font-size: 28px;
+}
+
+.result-header h3 {
+    margin: 0;
+    color: #3F4137;
+    font-size: 1.5em;
+}
+
+.result-content {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    line-height: 1.8;
+    font-size: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.result-content p {
+    margin: 0 0 15px 0;
+}
+
+.result-content p:last-child {
+    margin: 0;
+}
+
+/* Подсказки */
+.ai-hints {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.ai-hints h4 {
+    margin: 0 0 15px 0;
+    color: #3F4137;
+    font-size: 1.2em;
+}
+
+.ai-hints ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.ai-hints li {
+    margin: 10px 0;
+    color: #555;
+    line-height: 1.6;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ai-hints li:hover {
+    color: #667eea;
+    transform: translateX(5px);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .ai-title {
+        font-size: 2em;
+    }
+    
+    .ai-form,
+    .ai-result,
+    .ai-hints {
+        padding: 20px;
+    }
+    
+    .btn-ai {
+        width: 100%;
+        justify-content: center;
+    }
+}

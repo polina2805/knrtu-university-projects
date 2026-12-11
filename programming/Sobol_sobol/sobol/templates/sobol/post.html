@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block breadcrumbs %}
+<!-- Теги -->
+{% with post.tags.all as tags %}
+    {% if tags %}
+    <ul class="tags-list">
+        <li>Теги:</li>
+        {% for t in tags %}
+        <li><a href="{{ t.get_absolute_url }}">{{ t.tag }}</a></li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+{% endwith %}
+{% endblock %}
+
+{% block content %}
+<h1>{{ post.title }}</h1>
+
+<!-- 🔧 Кнопка редактирования (если есть разрешение change_sobol) -->
+{% if perms.sobol.change_sobol %}
+<p style="margin: 15px 0;">
+    <a href="{% url 'edit_page' post.slug %}" class="btn-edit">
+        ✏️ Редактировать шубу
+    </a>
+</p>
+{% endif %}
+
+<!-- 🆕 Кнопка "Опубликовать" (если есть кастомное разрешение publish_sobol) -->
+{% if perms.sobol.publish_sobol %}
+<p style="margin: 15px 0;">
+    <a href="{% url 'publish_post' post.slug %}" class="btn-publish">
+        📢 Опубликовать
+    </a>
+</p>
+{% endif %}
+
+{% if post.photo %}
+<p><img class="img-article-left" src="{{ post.photo.url }}" alt="{{ post.title }}"></p>
+{% endif %}
+
+<div class="post-content">
+    {{ post.content|linebreaks }}
+</div>
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block content %}
+{% include 'sobol/includes/nav.html' %}
+
+<h1>{{ title|capfirst }}</h1>
+<h2>Каталог товаров</h2>
+
+<ul class="posts-list">
+    {% for p in posts %}
+    <li class="post-item">
+        <div class="article-panel">
+            <p class="first">
+                Категория: {{ p.cat.name }} | 
+                Автор: {{ p.author.username|default:"неизвестен" }}
+            </p>
+            <p class="last">Дата: {{ p.time_update|date:"d-m-Y H:i:s" }}</p>
+        </div>
+
+        <h2>{{ p.title }}</h2>
+
+        {% if p.photo %}
+        <p>
+            <img src="{{ p.photo.url }}" alt="{{ p.title }}" style="max-width: 20%; height: auto; border-radius: 4px;">
+        </p>
+        {% endif %}
+
+        <p>{{ p.content }}</p>
+        <p><a href="{{ p.get_absolute_url }}">Читать пост</a></p>
+        
+        {% if not forloop.last %}
+        <hr>
+        {% endif %}
+    </li>
+    {% empty %}
+    <li>Постов пока нет. Добавьте первую шубу через форму!</li>
+    {% endfor %}
+</ul>
+
+{% include 'sobol/includes/nav.html' %}
+{% endblock %}

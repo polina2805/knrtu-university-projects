@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>{{ title }}</h1>
+
+<!-- 🗺️ Контейнер для карты (обязательные стили: ширина и высота!) -->
+<div id="map" style="width: 100%; height: 400px; margin: 20px 0; border-radius: 8px;"></div>
+
+<!-- 📍 Контактная информация -->
+<div class="contact-info">
+    <p><strong>📍 Адрес:</strong> г. Казань, ул. Карла Маркса, 10</p>
+    <p><strong>📞 Телефон:</strong> +7 (888) 888-88-88</p>
+    <p><strong>✉️ Email:</strong> info@sobol-shop.ru</p>
+</div>
+
+<!-- 🆕 Скрипт инициализации карты -->
+<script type="text/javascript">
+    // 🎯 Координаты вашей метки (замените на свои!)
+    // Как узнать координаты: откройте maps.yandex.ru → кликните ПКМ по точке → "Что здесь?"
+    const MY_COORDS = [55.796127, 49.106414];  // Пример: Казань, ул. Карла Маркса
+    
+    // 🚀 Инициализация после загрузки API и DOM
+    ymaps.ready(init);
+    
+    function init() {
+        // Создаём карту
+        const myMap = new ymaps.Map("map", {
+            center: MY_COORDS,  // Центр карты = координаты метки
+            zoom: 16,           // Масштаб (2 - весь мир, 19 - дом)
+            controls: ['zoomControl', 'geolocationControl']  // Кнопки управления
+        });
+        
+        // Создаём метку
+        const myPlacemark = new ymaps.Placemark(MY_COORDS, {
+            hintContent: 'Наш магазин',      // Подсказка при наведении
+            balloonContent: `
+                <strong>PSobol</strong><br>
+                г. Казань, ул. Карла Маркса, 10<br>
+                🕒 Пн-Вс: 10:00–20:00
+            `  // Контент при клике (поддерживает HTML)
+        }, {
+            // Опции метки
+            preset: 'islands#redCircleDotIcon',  // Стиль: красный кружок
+            draggable: false  // Запрет перетаскивания
+        });
+        
+        // Добавляем метку на карту
+        myMap.geoObjects.add(myPlacemark);
+        
+        // 🎯 Центрируем карту на метке (на всякий случай)
+        myMap.setCenter(MY_COORDS);
+    }
+</script>
+
+{% endblock %}

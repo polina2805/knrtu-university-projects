@@ -1,0 +1,258 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="ai-wrapper">
+    <!-- Заголовок -->
+    <div class="ai-header">
+        <div class="ai-icon-large">🤖</div>
+        <h1>ИИ-помощник по шубам</h1>
+        <p>Задайте вопрос — наш эксперт ответит!</p>
+    </div>
+
+    <!-- Форма -->
+    <form method="post" class="ai-chat-form">
+        {% csrf_token %}
+        <div class="input-wrapper">
+            <textarea 
+                name="prompt" 
+                id="prompt" 
+                rows="3"
+                placeholder="Как ухаживать за шубой из соболя?"
+                required>{{ prompt|default:'' }}</textarea>
+            <button type="submit" class="send-btn">
+                <span>💬</span> Отправить
+            </button>
+        </div>
+    </form>
+
+    <!-- Ответ ИИ -->
+    {% if result %}
+    <div class="ai-answer">
+        <div class="answer-bubble">
+            <div class="bubble-header">
+                <span class="bot-avatar">🤖</span>
+                <strong>ИИ-эксперт</strong>
+            </div>
+            <div class="bubble-content">
+                {{ result|linebreaks }}
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <!-- Подсказки -->
+    <div class="suggestions">
+        <h4>💡 Быстрые вопросы:</h4>
+        <div class="suggestion-chips">
+            <button class="chip" onclick="fillPrompt('Как ухаживать за шубой из соболя?')">
+                Уход за шубой
+            </button>
+            <button class="chip" onclick="fillPrompt('Какой размер шубы мне подойдёт?')">
+                Подбор размера
+            </button>
+            <button class="chip" onclick="fillPrompt('Чем отличается соболь от норки?')">
+                Соболь vs Норка
+            </button>
+            <button class="chip" onclick="fillPrompt('Как хранить шубу летом?')">
+                Хранение
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+function fillPrompt(text) {
+    document.getElementById('prompt').value = text;
+    document.getElementById('prompt').focus();
+}
+</script>
+
+<style>
+/* Стили прямо в шаблоне для быстрого результата */
+.ai-wrapper {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.ai-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.ai-icon-large {
+    font-size: 64px;
+    margin-bottom: 10px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.ai-header h1 {
+    font-size: 2em;
+    color: #3F4137;
+    margin: 10px 0;
+}
+
+.ai-header p {
+    color: #666;
+    font-size: 1.1em;
+}
+
+/* Форма чата */
+.ai-chat-form {
+    margin-bottom: 30px;
+}
+
+.input-wrapper {
+    display: flex;
+    gap: 10px;
+    background: white;
+    padding: 15px;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.input-wrapper textarea {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 16px;
+    font-family: inherit;
+    resize: none;
+    min-height: 50px;
+}
+
+.send-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+.send-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Ответ ИИ */
+.ai-answer {
+    margin-bottom: 30px;
+    animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.answer-bubble {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    border-left: 5px solid #667eea;
+}
+
+.bubble-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.bot-avatar {
+    font-size: 32px;
+}
+
+.bubble-header strong {
+    font-size: 1.2em;
+    color: #3F4137;
+}
+
+.bubble-content {
+    line-height: 1.8;
+    color: #333;
+    font-size: 16px;
+}
+
+.bubble-content p {
+    margin: 10px 0;
+}
+
+/* Подсказки */
+.suggestions {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.suggestions h4 {
+    margin: 0 0 15px 0;
+    color: #3F4137;
+}
+
+.suggestion-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chip {
+    background: white;
+    border: 2px solid #667eea;
+    color: #667eea;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.chip:hover {
+    background: #667eea;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Адаптивность */
+@media (max-width: 600px) {
+    .input-wrapper {
+        flex-direction: column;
+    }
+    
+    .send-btn {
+        width: 100%;
+    }
+    
+    .suggestion-chips {
+        flex-direction: column;
+    }
+    
+    .chip {
+        width: 100%;
+        text-align: center;
+    }
+}
+</style>
+
+{% endblock %}
